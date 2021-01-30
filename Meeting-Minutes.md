@@ -42,4 +42,44 @@ To discuss next meeting:
 - Choose team leader
 - Brainstorm on the appearance and extra features to implement
 - Set up user stories x3 + their descriptions
+
 ---
+
+**Meeting 2 - January 30 2021**
+3:30 to 5:11
+Note taker: Judith
+
+Discussed Topics:
+- Choose team lead :Judith
+- Choose framework : React and Django
+- Repo creation : Khairo
+
+Assigned user story creation:
+- Posting a picture : Judith and Jason
+- Following a user : Massimo and Karen
+- Leave comments: Yihen and Khairo
+
+Assigned readme file sections:
+- Objective : Judith
+- Description: Karen
+- Framework/Language : Khairo
+- Core Features : Judith
+
+Discussed and made a top three list of preferred additional features to be added to the project:
+- Live picture(timer)
+- Tagging a friend in a picture
+- Report an account
+
+There was a few questions regarding the project as a whole, therefore an email was sent to the TAs
+
+To be done for next meeting:
+- 3 user stories for the core features
+- Completed readme file
+- Create issues for sprint 2
+- Get answers from the TAs concerning the email sent
+
+To discuss next meeting:
+- Gather more information on React and Django 
+- Discuss people's preferences on doing either back end or front end
+
+
