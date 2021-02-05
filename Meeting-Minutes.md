@@ -89,23 +89,23 @@ To discuss next meeting:
 Note taker: Jason
 
 Discussed topics:
--Pair programming for work review
--Overview of frameworks and preferences
--How Django and React work
--Website application layout
--Task dividing
+* -Pair programming for work review
+* -Overview of frameworks and preferences
+* -How Django and React work
+* -Website application layout
+* -Task dividing
 
 Website layout:
--(Home page) links to (login), (search results) and (navbar search)
--(Login) links to (My profile) and (Post picture)
+* -(Home page) links to (login), (search results) and (navbar search)
+* -(Login) links to (My profile) and (Post picture)
 
 To be done for next meeting:
--Login, registration and homepage for February 12, 2021
--Finish 2 core features for Sprint 2 on February 19, 2021 (Post picture and leave comment)
+* -Login, registration and homepage for February 12, 2021
+* -Finish 2 core features for Sprint 2 on February 19, 2021 (Post picture and leave comment)
 
 Assigned parts:
--Front end (Yiheng, Jason, Khairo)
--Back end (Massimo, Karen, Judy)
+* -Front end (Yiheng, Jason, Khairo)
+* -Back end (Massimo, Karen, Judy)
 
 To discuss next meeting:
--Which features to complete for Sprint 3
+* -Which features to complete for Sprint 3
