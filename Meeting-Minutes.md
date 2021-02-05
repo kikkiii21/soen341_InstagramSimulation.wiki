@@ -82,4 +82,30 @@ To discuss next meeting:
 - Gather more information on React and Django 
 - Discuss people's preferences on doing either back end or front end
 
+---
 
+**Meeting 3 - February 5 2021**
+3:30 to 5:40
+Note taker: Jason
+
+Discussed topics:
+-Pair programming for work review
+-Overview of frameworks and preferences
+-How Django and React work
+-Website application layout
+-Task dividing
+
+Website layout:
+-(Home page) links to (login), (search results) and (navbar search)
+-(Login) links to (My profile) and (Post picture)
+
+To be done for next meeting:
+-Login, registration and homepage for February 12, 2021
+-Finish 2 core features for Sprint 2 on February 19, 2021 (Post picture and leave comment)
+
+Assigned parts:
+-Front end (Yiheng, Jason, Khairo)
+-Back end (Massimo, Karen, Judy)
+
+To discuss next meeting:
+-Which features to complete for Sprint 3
