@@ -133,4 +133,6 @@ Assigned parts:
 * Back end (Massimo, Karen, Judy)
 
 To discuss next meeting:
-* discussing sprint 3 and user stories related to it.
+* discussing sprint 3 and user stories related to it
+* choose and set up a testing service
+*  frontend/backend integration
