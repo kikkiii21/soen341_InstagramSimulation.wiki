@@ -121,7 +121,7 @@ Discussed topics:
 * Briefly talked about testing services (Travis, Jest)
 * GitHub user story structure and deriving tasks from the original user story 
 
-To be done for next meeting: (Next meeting on Tuesday, February 16)
+To be done for next meeting: (Next meeting on Tuesday, February 16 at 4:00PM)
 * complete backend functions for register/sign in and posting a picture and fix any related bugs. 
 * finish implementing home page in the frontend using ReactJS
 * start working on adding a comment to a picture in the frontend
