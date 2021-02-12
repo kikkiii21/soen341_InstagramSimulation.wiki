@@ -116,17 +116,17 @@ To discuss next meeting:
 Note taker: Khairo
 
 Discussed topics:
-* - Overview of the backend functions (login/sign-up)
-* - Briefly discussed issues with routing/integration between frontend and backend
-* - Briefly talked about testing services (Travis, Jest)
-* - GitHub user story structure and deriving tasks from the original user story 
+* -Overview of the backend functions (login/sign-up)
+* -Briefly discussed issues with routing/integration between frontend and backend
+* -Briefly talked about testing services (Travis, Jest)
+* -GitHub user story structure and deriving tasks from the original user story 
 
 To be done for next meeting: (Next meeting on Tuesday, February 16)
-* - complete backend functions for register/sign in and posting a picture and fix any related bugs. 
-* - finish implementing home page in the frontend using ReactJS
-* - start working on adding a comment to a picture in the frontend
-* - start working on adding a comment functionality for backend
-* - adjust user stories to follow guidelines provided by the TA's
+* -complete backend functions for register/sign in and posting a picture and fix any related bugs. 
+* -finish implementing home page in the frontend using ReactJS
+* -start working on adding a comment to a picture in the frontend
+* -start working on adding a comment functionality for backend
+* -adjust user stories to follow guidelines provided by the TA's
 
 Assigned parts:
 * -Front end (Yiheng, Jason, Khairo)
