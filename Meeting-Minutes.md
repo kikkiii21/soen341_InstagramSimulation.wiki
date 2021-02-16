@@ -138,7 +138,9 @@ To discuss next meeting:
 *  frontend/backend integration
 
 ---
-# Meeting 5 - February 16, 2021, 4:05-4:50 Note taker: Massimo
+** Meeting 5 - February 16, 2021**
+4:05-4:50 
+Note taker: Massimo
 
 Discussed topics:
 -frontend/backend integration
