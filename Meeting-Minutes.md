@@ -143,24 +143,22 @@ To discuss next meeting:
 Note taker: Massimo
 
 Discussed topics:
--frontend/backend integration
--Talked about the look of the home page and merging the navbar into the homepage
--Talked about how the Django rest framework is not helping us to link users.
--Logging in and registering for an account is done both with and without the rest framework.
--Using pipenv to install pillow package or any other packages in the future.
-
+* frontend/backend integration
+* Talked about the look of the home page and merging the navbar into the homepage
+* Talked about how the Django rest framework is not helping us to link users.
+* Logging in and registering for an account is done both with and without the rest framework.
+* Using pipenv to install pillow package or any other packages in the future.
 
 To be done for next meeting: (Next meeting on Saturday, February 20 at 4:30 PM:
--do some major progress on the post user story and have almost finished the posting-feature
--have a user profile and be able to connect with the frontend.
-
+* do some major progress on the post user story and have almost finished the posting-feature
+* have a user profile and be able to connect with the frontend.
 
 Assigned parts:
--Jason and Yi-Heng working on the homepage.
--backend people will meet up to talk about how to divide the work.
+* Jason and Yi-Heng working on the homepage.
+* backend people will meet up to talk about how to divide the work.
 
 To discuss next meeting:
--test the posting feature
--start dividing the task for doing the comments.
--discussing sprint 3 and user stories related to it
--choose and set up a testing service.
+* test the posting feature
+* start dividing the task for doing the comments.
+* discussing sprint 3 and user stories related to it
+* choose and set up a testing service.
