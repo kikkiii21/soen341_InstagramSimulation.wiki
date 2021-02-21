@@ -162,3 +162,34 @@ To discuss next meeting:
 * start dividing the task for doing the comments.
 * discussing sprint 3 and user stories related to it
 * choose and set up a testing service.
+
+**Meeting 6 - February 20 2021**
+4:30 to 6:00
+Note taker: Yiheng
+***
+ Discussed topics:
+* Backend integration: The posting feature is done
+* Frontend integration: Discussed further requirements from the backend to implement frontend
+* Discussed further how to link the backend to the frontend
+* Discussed how to manage the photo(link) database with the user
+* Choose Travis as our testing service
+
+***
+To be done next meeting:(Tuesday, Feb 23rd 4:00 pm)
+* Frontend and Backend should be able to connect
+* backend fixing the endpoint; Url should be working
+* frontend fixing the request; Navbar be added successfully
+* Comment system be implemented
+* Task breakdown, and risk level for all user stories
+
+***
+Assigned Parts:
+frontend(Yiheng, Jason, Khairo): comments
+Backend (Massimo, Karen, Judy): link
+
+***
+To discuss the next meeting:
+* Testing the connection between backend and frontend, further discuss depend on
+* the situation
+* Talk about sprint3 features
+* Give the risk level for each user story
