@@ -163,6 +163,9 @@ To discuss next meeting:
 * discussing sprint 3 and user stories related to it
 * choose and set up a testing service.
 
+
+***
+
 **Meeting 6 - February 20 2021**
 4:30 to 6:00
 Note taker: Yiheng
