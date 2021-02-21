@@ -185,8 +185,8 @@ To be done next meeting:(Tuesday, Feb 23rd 4:00 pm)
 * Task breakdown, and risk level for all user stories
 
 Assigned Parts:
-frontend(Yiheng, Jason, Khairo): comments
-Backend (Massimo, Karen, Judy): link
+* frontend(Yiheng, Jason, Khairo): comments
+* Backend (Massimo, Karen, Judy): link
 
 To discuss the next meeting:
 * Testing the connection between backend and frontend, further discuss depend on
