@@ -193,3 +193,30 @@ To discuss the next meeting:
 * the situation
 * Talk about sprint3 features
 * Give the risk level for each user story
+
+***
+
+**Meeting 7 - February 23 2021**
+4:00 to 6:00
+Note taker: Karen
+
+ Discussed topics:
+* Backend/frontend links demo: work still needs to be done
+* Register, login, logout, post functions are complete
+* Comment UI frontend has been created
+* Presenter for Sprint 2: Judy
+* Discussed risk levels and priority levels for all user stories
+* Finalized task breakdowns for user stories
+
+To be done next meeting:(Tuesday, Feb 23rd 4:00 pm)
+* Frontend and Backend should be fully connected (redirects)
+* Finalize Comment frontend and backend
+* Logout page
+* Finalize Navbar and branch merge
+* Ask prof what "follow a user" means concretely
+* Ask if issues need priority levels
+
+To discuss the next meeting:
+* UML diagrams
+* Separation of tasks
+
