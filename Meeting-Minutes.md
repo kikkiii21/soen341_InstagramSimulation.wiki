@@ -208,7 +208,7 @@ Note taker: Karen
 * Discussed risk levels and priority levels for all user stories
 * Finalized task breakdowns for user stories
 
-To be done next meeting:(Tuesday, Feb 23rd 4:00 pm)
+To be done next meeting:(Friday, Feb 26rd 4:30 pm)
 * Frontend and Backend should be fully connected (redirects)
 * Finalize Comment frontend and backend
 * Logout page
