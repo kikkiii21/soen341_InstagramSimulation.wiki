@@ -220,3 +220,4 @@ To discuss the next meeting:
 * UML diagrams
 * Separation of tasks
 
+## SPRINT 3
