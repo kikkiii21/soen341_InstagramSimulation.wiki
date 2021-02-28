@@ -221,3 +221,29 @@ To discuss the next meeting:
 * Separation of tasks
 
 ## SPRINT 3
+---
+**Meeting 8 - February 23 2021**
+5:30 to 7:20**
+Note taker: Judith
+
+Discussed Topics:
+- Extra feature to be implemented(Settings page); we need to confirmation of the TA to know if the settings page where a user can modify its information and profile picture is enough, if not, we can also add report a user
+- Commenting feature; how the comments will be displayed (collapsable button)
+- Following a user feature; we agreed to add a component that will display the amount of followers and followees and will be looking at documentation on how to implement that feature from the backend.
+- We need to create a Profile page; where the user info and posts are displayed
+- Assigned points to user stories
+- UML diagram; assigned to Judith and expected to be completed the week before the presentation for sprint 3
+    
+To be done for next meeting:(Friday March 5th, 4h30)
+- Registration : add a message when a username is already taken -Khairo
+- Discuss backend implementation for following a user -Judith
+- Cleaned code : consistent variable names and proper routing names -Karen,Massimo
+- Complete linking backend and frontend for the comment function -Karen
+- Complete collapsable button for comments -Jason
+- Complete Profile page frontend structure -Yiheng
+
+
+To discuss next meeting:
+- Implementation of following a user feature from the backend perspective
+- Additional feature implementation
+- Create user stories for sprint 4 
