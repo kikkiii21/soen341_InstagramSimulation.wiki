@@ -247,3 +247,27 @@ To discuss next meeting:
 - Implementation of following a user feature from the backend perspective
 - Additional feature implementation
 - Create user stories for sprint 4 
+
+---
+
+**Meeting 9 - March 5 2021**
+4:30 to 5:15
+Note taker: Jason
+
+Discussed topics: 
+* What works and what doesn't so far
+* The commenting should be its own component
+* Following a user (how to link frontend and backend)
+* Code cleanup as we go
+* Pull request for registration
+* Following user method backend
+
+To be done next meeting:(Friday March 7, 4:30 PM)
+* Finishing comment list function - Jason, Karen
+* Cleaning up code -Everybody
+* Follow button on profile page - Jason
+* Profile page styling - Yiheng
+
+To discuss next meeting:
+* User stories for sprint 4
+* Verify that everything works and is done
