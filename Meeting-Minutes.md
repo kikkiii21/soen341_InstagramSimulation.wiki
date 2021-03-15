@@ -271,3 +271,30 @@ To be done next meeting:(Friday March 7, 4:30 PM)
 To discuss next meeting:
 * User stories for sprint 4
 * Verify that everything works and is done
+
+---
+**Meeting 10 - March 14 2021**
+5:00 to 6:15
+Note taker: Khairo
+
+Discussed topics:
+* Discussed what is still needed for commenting function frontend and backend.
+* Talked about frontend pages structure and functions (pages we need and what they do).
+* Briefly discussed code structure and code clean-up and what needs to be changed.  
+* Discussed acceptance testing and continuous integration.
+* talked about the project block diagram and its structure.
+* Discussed and set priority and story points for various user stories and issues.
+
+To be done for next meeting: (Next meeting on Tuesday, March 16 at 4:00PM)
+* complete commenting function frontend and connecting it to backend. 
+* Finish profile page styling and functions. 
+* Finish frontend follow page and connecting it to backend API endpoint.
+* General code clean up and variable names check. 
+* frontend/backend integration and testing.
+
+To discuss next meeting:
+* Create acceptance testing criteria for main user stories. 
+* Finalized block diagram creation.
+* Connecting and finalizing follow a user system.
+* Discuss code quality and related issues.
+* Talk about sprint 4 planning.
