@@ -5,7 +5,7 @@
 * Class Names are Capitalized (eg. FollowListAPI)
 * Function names are in snail case.
 
-### JavaScript
+### JavaScript code
 * The styling of JavaScript code follows this general guideline. https://www.labkey.org/Documentation/wiki-page.view?name=naming
 * variable names/components are in camel case (eg. a variable for the number of followers: numberOfFollowers)
 
