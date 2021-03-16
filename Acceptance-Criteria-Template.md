@@ -1,6 +1,16 @@
-** to be added before the user point **
+**to be added before the user story points**
+
 Acceptance Criteria:
+
 As a website user, 
-['Add on action per line that the User will do (first person)']
+
+['Add on action per line that the User will do (first person)'
+
+I something
+
+I something
+...
+]
+
 [Output: successful outcome]
 
