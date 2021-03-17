@@ -14,3 +14,5 @@ I something
 
 [Output: successful outcome]
 
+Acceptance test : Await result [passed or not in application]
+ 
