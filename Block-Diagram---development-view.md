@@ -1,1 +1,1 @@
--insert template
+[[images/soen341 Block Diagram.jpg]]
