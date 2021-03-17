@@ -20,15 +20,39 @@
 ### Server side (Rest API) Routes
 * admin/ "Django GUI for accessing and updating models"
 * posts/ "Rest API route showing all the post of every user"
-* posts/<int:pk>/ "Rest API route showing all the post of one user with given user id"
+* posts/<int:pk>/ "Rest API route showing all the post of one user with given user-id"
 * posts/<post_id>/comments "Rest API route showing all the comments of one post with given post id"
 * join [name='register-user'] (with .json format) "Rest API route to register a new user"
 * login [name='login-user'] (with .json format) "Rest API route to login an existing user"
 * users/ [name='list-all-users'] (with .json format) "Rest API route showing every user"
 * user/<int:pk>/ (with .json format) "Rest API route showing one user of given id"
 * profiles/ [name='list-all-profiles'] (with .json format) "Rest API route showing all profiles (every user has a profile)"
-* follow/ (with .json format) "Rest API route showing all the connection (every follow action that was done on the site)"
+* follow/ (with .json format) "Rest API route showing all the connection (stores every follow that was done on the site)"
 * followingEndpoint/ (with .json format) "Rest API route showing the posts of followed users based on who is logged in and who they are following"
 * logout [name='logout-user'] (with .json format) "Rest API route to logout a user"
 * comments/ (with .json format) "Rest API route showing all comments on the side"
+
 # variable names
+### Python class names
+* Profile (The model class for profiles in the database)
+* Follow (The model class for follows in the database)
+* Post (The model class for posts in the database)
+* Comment (The model class for comments in the database)
+* UserSerializer (Serializer to put in a user)
+* ProfileSerializer (Serializer to put in a new profile)
+* RegisterSerializer (Serializer to register a new user)
+* LoginSerializer (Serializer to login an existing user)
+* FollowSerializer (Serializer to make a new follower)
+* PostSerializer (Serializer to make a new post)
+* CommentSerializer (Serializer to make a new comment)
+* UserListAPI (Views class showing all the users)
+* ProfileListAPI (Views class showing all the profiles)
+* FollowedPostsAPI (Views class showing the posts that a user is following)
+* CommentListAPI (Views class showing all the comments)
+* PostAPI (Views class showing all the posts of every user)
+* PostDetailAPI (Views class showing all the posts of one user)
+* PostCommentsAPI (Views class showing all the comments of a particular post)
+* 
+
+
+
