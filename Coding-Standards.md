@@ -1,4 +1,4 @@
-# quality of code
+# Quality of code
 ###  Python code
 * The styling of python code follows PEP8 documentation. https://www.python.org/dev/peps/pep-0008/#type-variable-names
 * Variable name are almost always written in snail case (eg. a variable for the number of followers: number_of_followers)
@@ -11,26 +11,26 @@
 
 # Routes
 ### Client Routes
-* signup "The signup page as a new user"
-* signin "The signin page for existing users"
+* register "The signup page as a new user"
+* login "The signin page for existing users"
 * homepage "The homepage showing the list of all post on the website"
 * following "A page to show the post of the users whom someone is following"
-* Profile "A profile page with the users posts"
+* profile "A profile page with the users posts"
 
 ### Server side (Rest API) Routes
 * admin/ "Django GUI for accessing and updating models"
-* posts/ "Rest API route showing all the post of every user"
-* posts/<int:pk>/ "Rest API route showing all the post of one user with given user-id"
-* posts/<post_id>/comments "Rest API route showing all the comments of one post with given post id"
-* join [name='register-user'] (with .json format) "Rest API route to register a new user"
-* login [name='login-user'] (with .json format) "Rest API route to login an existing user"
-* users/ [name='list-all-users'] (with .json format) "Rest API route showing every user"
-* user/<int:pk>/ (with .json format) "Rest API route showing one user of given id"
-* profiles/ [name='list-all-profiles'] (with .json format) "Rest API route showing all profiles (every user has a profile)"
-* follow/ (with .json format) "Rest API route showing all the connection (stores every follow that was done on the site)"
+* postsEndpoint/ "Rest API route showing all the post of every user"
+* postsEndpoint/<int:pk>/ "Rest API route showing all the post of one user with given user-id"
+* postsEndpoint/<post_id>/comments "Rest API route showing all the comments of one post with given post id"
+* registerEndpoint [name='register-user'] (with .json format) "Rest API route to register a new user"
+* loginEndpoint [name='login-user'] (with .json format) "Rest API route to login an existing user"
+* userlistEndpoint/ [name='list-all-users'] (with .json format) "Rest API route showing every user"
+* userEndpoint/<int:pk>/ (with .json format) "Rest API route showing one user of given id"
+* profilelistEndpoint/ [name='list-all-profiles'] (with .json format) "Rest API route showing all profiles (every user has a profile)"
+* followEndpoint/ (with .json format) "Rest API route showing all the connection (stores every follow that was done on the site)"
 * followingEndpoint/ (with .json format) "Rest API route showing the posts of followed users based on who is logged in and who they are following"
-* logout [name='logout-user'] (with .json format) "Rest API route to logout a user"
-* comments/ (with .json format) "Rest API route showing all comments on the side"
+* logoutEndpoint [name='logout-user'] (with .json format) "Rest API route to logout a user"
+* commentsEndpoint/ (with .json format) "Rest API route showing all comments on the side"
 
 # variable names
 ### Python class names
@@ -52,7 +52,3 @@
 * PostAPI (Views class showing all the posts of every user)
 * PostDetailAPI (Views class showing all the posts of one user)
 * PostCommentsAPI (Views class showing all the comments of a particular post)
-* 
-
-
-
