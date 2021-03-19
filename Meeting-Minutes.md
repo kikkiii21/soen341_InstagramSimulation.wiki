@@ -310,7 +310,7 @@ Discussed topics:
 * Acceptance testing and Travis CI test
 * Going over Django TestCase, finding tutorials
 
-To be done for next meeting: (Next meeting on Friday, March 21 at 7:00PM)
+To be done for next meeting: (Next meeting on Sunday, March 21 at 7:00PM)
 * Each person does a user story acceptance test(Judy:1, Karen:7, Khairo:9, Yiheng:2, Jason:36, Massimo:60,61)
 * Each of us tries to do an issue for a task
 * Come up with some (more than 1) tests for Travis CI.
