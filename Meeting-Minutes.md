@@ -82,6 +82,7 @@ To discuss next meeting:
 - Gather more information on React and Django 
 - Discuss people's preferences on doing either back end or front end
 
+## SPRINT 2
 ---
 
 **Meeting 3 - February 5 2021**
