@@ -321,3 +321,6 @@ To be done for next meeting: (Next meeting on Friday, March 21 at 7:00PM)
 To discuss next meeting:
 * Discuss the additional feature.
 * Discuss name for our Instagram app
+
+## SPRINT 4
+---
