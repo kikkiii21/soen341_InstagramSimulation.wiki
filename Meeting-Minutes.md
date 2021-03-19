@@ -305,21 +305,18 @@ To discuss next meeting:
 Note taker: Massimo
 
 Discussed topics:
-
-	• Fixing the components for the frontend
-	• Acceptance testing and Travis CI test
-	• Going over Django TestCase, finding tutorials
+* Fixing the components for the frontend
+* Acceptance testing and Travis CI test
+* Going over Django TestCase, finding tutorials
 
 To be done for next meeting: (Next meeting on Friday, March 21 at 7:00PM)
-
-	• Each person does a user story acceptance test(Judy:1, Karen:7, Khairo:9, Yiheng:2, Jason:36, Massimo:60,61)
-	• Each of us tries to do an issue for a task
-	• Come up with some (more than 1) tests for Travis CI.
-	• Create a test tonight and send to TA for confirmation.
-	• Link button for follow core feature to complete core feature
-	• Clean up code in cleanup branch add documentation for variable naming convention from python and JavaScript. 
+* Each person does a user story acceptance test(Judy:1, Karen:7, Khairo:9, Yiheng:2, Jason:36, Massimo:60,61)
+* Each of us tries to do an issue for a task
+* Come up with some (more than 1) tests for Travis CI.
+* Create a test tonight and send to TA for confirmation.
+* Link button for follow core feature to complete core feature
+* Clean up code in cleanup branch add documentation for variable naming convention from python and JavaScript. 
 	
 To discuss next meeting:
-
-	• Discuss the additional feature.
-Discuss name for our Instagram app
+* Discuss the additional feature.
+* Discuss name for our Instagram app
