@@ -324,3 +324,48 @@ To discuss next meeting:
 
 ## SPRINT 4
 ---
+**Meeting 12 - March 21 2021**
+19:00 to 20:45
+Note taker: Karen
+
+Discussed topics:
+* App name: Postagram
+* Acceptance Criteria comments to be included in pull requests
+* Assigned tasks for Sprint 4
+* Project report
+* Project presentation
+	
+To be done for next meeting: (Next meeting on Friday, March 26 at 4:35PM)
+* Settings page: Khairo
+* Backend update function: Judy
+* Find styling template: Judy
+* Frontend styling: Yiheng + Jason
+* Organize React components into folders: Khairo
+* Link settings backend/frontend: Judy
+* Create project report wiki page template: Judy
+* TA Questions:Karen
+  * What's considered an input group (e.g. an app)? 
+  * Do we need to make our repo public for clickable links to work?
+  * What are important files in django and react (explain how it works)?
+  * How does UML work for django and react (are apps considered classes?)
+  * What is static analysis is?
+  * Do we need to submit a powerpoint file?
+* Project Report (please write directly in the repo wiki page)
+  * Team members: Judy
+  * Project Summary: Karen
+  * Velocity + list of US: Judy
+  * Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+  * Infrastructure: Massimo
+  * Name Convention: Massimo
+  * Code: Jason
+  * Continuous Integration: Karen + Jason/Massimo/Judy
+  * Testing tables: Yiheng
+  * Describe CI environment: Karen + Jason/Massimo
+  * Static Analysis: Khairo
+		
+To discuss next meeting:
+* Verify status of project report progress
+* UML diagram content
+* Discuss safety/protection of endpoint access
+* Discuss presentation (task separation)
+* Finalize submission schedule
