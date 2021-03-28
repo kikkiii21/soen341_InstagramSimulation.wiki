@@ -377,41 +377,41 @@ Note taker: YiHeng
 
 Discussed topics:
 
-*Setting Page Progress
-*Style Template 
-*TA's response to the questions
-*10 Testing cases example possibilities 
-*How to organize file requirement with Django for the report
-*Static Analysis
-*PowerPoint for presentation
-*Design Pattern
-*Safety/protection of endpoint access
-*presentation task separated
+* Setting Page Progress
+* Style Template 
+* TA's response to the questions
+* 10 Testing cases example possibilities 
+* How to organize file requirement with Django for the report
+* Static Analysis
+* PowerPoint for presentation
+* Design Pattern
+* Safety/protection of endpoint access
+* presentation task separated
 
 To be done for next meeting: (Next meeting on Thursday, April 1st at 4:35 PM)
-*UML diagram: Yiheng
-*Setting Page to be done: Judy&Khairo
-*Testing feature: Karen, Massimo
-*Frontend styling:yiheng+Jason
+* UML diagram: Yiheng
+* Setting Page to be done: Judy&Khairo
+* Testing feature: Karen, Massimo
+* Frontend styling:yiheng+Jason
 
 
 Task assigned:
-*Presentation speaker: Khairo Khatib
-*PowerPoint: Massimo, Jason
-*Project Report (please write directly on the repo wiki page)
-  *Team members: Judy
-  *Project Summary: Karen
-  *Velocity + list of US: Judy
-  *Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
-  *Infrastructure: Massimo
-  *Name Convention: Massimo
-  *Code: Jason
-  *Continuous Integration: Karen + Jason/Massimo/Judy
-  *Testing tables: Yiheng
-  *Describe CI environment: Karen + Jason/Massimo
-  *Static Analysis: Khairo
+* Presentation speaker: Khairo Khatib
+* PowerPoint: Massimo, Jason
+* Project Report (please write directly on the repo wiki page)
+  * Team members: Judy
+  * Project Summary: Karen
+  * Velocity + list of US: Judy
+  * Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+  * Infrastructure: Massimo
+  * Name Convention: Massimo
+  * Code: Jason
+  * Continuous Integration: Karen + Jason/Massimo/Judy
+  * Testing tables: Yiheng
+  * Describe CI environment: Karen + Jason/Massimo
+  * Static Analysis: Khairo
 
 To discuss the next meeting:
-  *UML diagram
-  *Project Report Progress
-  *PowerPoint Progress
+  * UML diagram
+  * Project Report Progress
+  * PowerPoint Progress
