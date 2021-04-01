@@ -11,7 +11,9 @@
 |YiHengYan      |Yi Heng Yan     |40060587 |                 |
 
 ## Project Summary
-**max 1 paragraph**
+Wish your social media app had less spam chain messages? Are you wasting time scrolling through long posts? Postagram is a brand-new social media app that keeps people in the loop through picture sharing without the spam and fuss. Explore the world through the adventures of other users with their posts or keep in touch with your loved ones. With our easy sign-up process, you can breezy get posting within seconds and enjoy the clutter-free interface. 
+
+Skip the spam, use Postagram. 
 
 ## Velocity and a list of user stories and non-story tasks for each iteration
 **(make sure the iteration is a clickable link to the milestone/sprint on GitHub)**
