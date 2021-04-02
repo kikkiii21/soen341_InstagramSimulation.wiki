@@ -415,3 +415,43 @@ To discuss the next meeting:
   * UML diagram
   * Project Report Progress
   * PowerPoint Progress
+
+---
+
+**Meeting 14 - April 1 2021**
+ 19:00 to 20:00 
+Note taker: Jason
+
+Discussed topics:
+
+* UML diagram questions
+* Settings page issue
+* Travis CI testing
+* Project report (elevator pitch, infrastructure, static analysis)
+
+
+To be done for next meeting: (Next meeting on Thursday, April 9th at 4:30 PM)
+* UML diagram
+* Progress on project report
+
+
+Task assigned:
+* Presentation speaker: Khairo Khatib
+* PowerPoint: Massimo, Jason
+* Project Report (please write directly on the repo wiki page)
+  * Team members: Judy
+  * Project Summary: Karen
+  * Velocity + list of US: Judy
+  * Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+  * Infrastructure: Massimo
+  * Name Convention: Massimo
+  * Code: Jason
+  * Continuous Integration: Karen + Jason/Massimo/Judy
+  * Testing tables: Yiheng
+  * Describe CI environment: Karen + Jason/Massimo
+  * Static Analysis: Khairo
+
+To discuss the next meeting:
+  * TA answers to our questions
+  * Project Report Progress
+  * PowerPoint Progress
