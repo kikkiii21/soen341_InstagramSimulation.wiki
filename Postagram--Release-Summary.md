@@ -79,11 +79,11 @@ List the 5 most important unit test with links below.
 List the 5 most important acceptance tests with links below.
 |Test File path with a clickable GitHub link |Purpose (1 line description)|
 |--------------------------------------------|----------------------------|
-|                                            |                            |
-|                                            |                            |
-|                                            |                            |
-|                                            |                            |
-|                                            |                            |
+|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/1|To Test the feature of a user can post a picture to the website|
+|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/2|To Test the feature of a user can successfully follow someone and have the following page where can see the followed posts|
+|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/7|To Test the feature of a user can successfully comment on posts(others and himself) )|
+|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/9|To Test the feature of a user can register for an account and login in |
+|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/60|To test the user who logged in can have a profile page that display all his posts|
 
 Describe your continuous integration environment. Include a link to your CI.
 
