@@ -4,7 +4,7 @@
 * First name settings page
 * Last name settings page
 * Email settings page
-* Password settings page
+* Old password settings page
+* New password settings page
 * Profile picture settings page
-* 
-* 
+* Posting a picutre
