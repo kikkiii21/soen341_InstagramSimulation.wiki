@@ -7,4 +7,4 @@
 * Old password settings page
 * New password settings page
 * Profile picture settings page
-* Posting a picutre
+* Posting a picture
