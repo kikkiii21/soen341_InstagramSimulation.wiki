@@ -1,1 +1,1 @@
-[[images/soen341 Block Diagram.jpg]]
+[[images/soen341 Block Diagram]]
