@@ -82,6 +82,7 @@ To discuss next meeting:
 - Gather more information on React and Django 
 - Discuss people's preferences on doing either back end or front end
 
+## SPRINT 2
 ---
 
 **Meeting 3 - February 5 2021**
@@ -305,21 +306,190 @@ To discuss next meeting:
 Note taker: Massimo
 
 Discussed topics:
+* Fixing the components for the frontend
+* Acceptance testing and Travis CI test
+* Going over Django TestCase, finding tutorials
 
-	• Fixing the components for the frontend
-	• Acceptance testing and Travis CI test
-	• Going over Django TestCase, finding tutorials
-
-To be done for next meeting: (Next meeting on Friday, March 21 at 7:00PM)
-
-	• Each person does a user story acceptance test(Judy:1, Karen:7, Khairo:9, Yiheng:2, Jason:36, Massimo:60,61)
-	• Each of us tries to do an issue for a task
-	• Come up with some (more than 1) tests for Travis CI.
-	• Create a test tonight and send to TA for confirmation.
-	• Link button for follow core feature to complete core feature
-	• Clean up code in cleanup branch add documentation for variable naming convention from python and JavaScript. 
+To be done for next meeting: (Next meeting on Sunday, March 21 at 7:00PM)
+* Each person does a user story acceptance test(Judy:1, Karen:7, Khairo:9, Yiheng:2, Jason:36, Massimo:60,61)
+* Each of us tries to do an issue for a task
+* Come up with some (more than 1) tests for Travis CI.
+* Create a test tonight and send to TA for confirmation.
+* Link button for follow core feature to complete core feature
+* Clean up code in cleanup branch add documentation for variable naming convention from python and JavaScript. 
 	
 To discuss next meeting:
+* Discuss the additional feature.
+* Discuss name for our Instagram app
 
-	• Discuss the additional feature.
-Discuss name for our Instagram app
+## SPRINT 4
+---
+**Meeting 12 - March 21 2021**
+19:00 to 20:45
+Note taker: Karen
+
+Discussed topics:
+* App name: Postagram
+* Acceptance Criteria comments to be included in pull requests
+* Assigned tasks for Sprint 4
+* Project report
+* Project presentation
+	
+To be done for next meeting: (Next meeting on Friday, March 26 at 4:35PM)
+* Settings page: Khairo
+* Backend update function: Judy
+* Find styling template: Judy
+* Frontend styling: Yiheng + Jason
+* Organize React components into folders: Khairo
+* Link settings backend/frontend: Judy
+* Create project report wiki page template: Judy
+* TA Questions:Karen
+  * What's considered an input group (e.g. an app)? 
+  * Do we need to make our repo public for clickable links to work?
+  * What are important files in django and react (explain how it works)?
+  * How does UML work for django and react (are apps considered classes?)
+  * What is static analysis is?
+  * Do we need to submit a powerpoint file?
+* Project Report (please write directly in the repo wiki page)
+  * Team members: Judy
+  * Project Summary: Karen
+  * Velocity + list of US: Judy
+  * Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+  * Infrastructure: Massimo
+  * Name Convention: Massimo
+  * Code: Jason
+  * Continuous Integration: Karen + Jason/Massimo/Judy
+  * Testing tables: Yiheng
+  * Describe CI environment: Karen + Jason/Massimo
+  * Static Analysis: Khairo
+		
+To discuss next meeting:
+* Verify status of project report progress
+* UML diagram content
+* Discuss safety/protection of endpoint access
+* Discuss presentation (task separation)
+* Finalize submission schedule
+
+---
+**Meeting 13 - March 27 2021**
+ 19:00 to 20:00 
+Note taker: YiHeng
+
+Discussed topics:
+
+* Setting Page Progress
+* Style Template 
+* TA's response to the questions
+* 10 Testing cases example possibilities 
+* How to organize file requirement with Django for the report
+* Static Analysis
+* PowerPoint for presentation
+* Design Pattern
+* Safety/protection of endpoint access
+* presentation task separated
+
+To be done for next meeting: (Next meeting on Thursday, April 1st at 4:35 PM)
+* UML diagram: Yiheng
+* Setting Page to be done: Judy&Khairo
+* Testing feature: Karen, Massimo
+* Frontend styling:yiheng+Jason
+
+
+Task assigned:
+* Presentation speaker: Khairo Khatib
+* PowerPoint: Massimo, Jason
+* Project Report (please write directly on the repo wiki page)
+  * Team members: Judy
+  * Project Summary: Karen
+  * Velocity + list of US: Judy
+  * Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+  * Infrastructure: Massimo
+  * Name Convention: Massimo
+  * Code: Jason
+  * Continuous Integration: Karen + Jason/Massimo/Judy
+  * Testing tables: Yiheng
+  * Describe CI environment: Karen + Jason/Massimo
+  * Static Analysis: Khairo
+
+To discuss the next meeting:
+  * UML diagram
+  * Project Report Progress
+  * PowerPoint Progress
+
+---
+
+**Meeting 14 - April 1 2021**
+ 19:00 to 20:00 
+Note taker: Jason
+
+Discussed topics:
+
+* UML diagram questions
+* Settings page issue
+* Travis CI testing
+* Project report (elevator pitch, infrastructure, static analysis)
+
+
+To be done for next meeting: (Next meeting on Thursday, April 9th at 4:30 PM)
+* UML diagram
+* Progress on project report
+
+
+Task assigned:
+* Presentation speaker: Khairo Khatib
+* PowerPoint: Massimo, Jason
+* Project Report (please write directly on the repo wiki page)
+  * Team members: Judy
+  * Project Summary: Karen
+  * Velocity + list of US: Judy
+  * Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+  * Infrastructure: Massimo
+  * Name Convention: Massimo
+  * Code: Jason
+  * Continuous Integration: Karen + Jason/Massimo/Judy
+  * Testing tables: Yiheng
+  * Describe CI environment: Karen + Jason/Massimo
+  * Static Analysis: Khairo
+
+To discuss the next meeting:
+  * TA answers to our questions
+  * Project Report Progress
+  * PowerPoint Progress
+---
+**Meeting 15 - April 10 2021**
+19:00 to 20:45
+Note taker: Judith
+
+Discussed topics:
+* UML diagram
+* PPT for presentation
+* Project report; what is left to do
+* Sprint 4 presenter : Karen
+
+Project Report:
+* Team member section : to be completed once app is done
+* Project Summary: ok
+* Velocity: TBC next meeting
+* Block Diagram: ok
+* UML Diagram: TBC next meeting
+* Infrastructure: TBC next meeting
+* Test and CI: TBC next meeting
+* Testing tables: to be completed once the app is done
+* Static Analisys: TBC next meeting
+
+
+To be done for next meeting: (Next meeting on Tuesday, April 13 at 4PM)
+* TA confirmation about Router page component on MUL diagram
+* TA confirmation about if old/new password tests can count towards the 10 tests
+* Styling; bootstrap navbar, change icon and name, resize profile pic radius 
+* PPT
+
+		
+To discuss next meeting:
+* Verify status of project report progress; TBC sections
+* UML diagram content
+* Discuss TA's response if we have 
+* Review PPT for presentation
+* Finalize submission schedule
+
+
