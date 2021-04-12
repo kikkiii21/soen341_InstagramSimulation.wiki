@@ -455,3 +455,41 @@ To discuss the next meeting:
   * TA answers to our questions
   * Project Report Progress
   * PowerPoint Progress
+---
+**Meeting 15 - April 10 2021**
+19:00 to 20:45
+Note taker: Judith
+
+Discussed topics:
+* UML diagram
+* PPT for presentation
+* Project report; what is left to do
+* Sprint 4 presenter : Karen
+
+Project Report:
+* Team member section : to be completed once app is done
+* Project Summary: ok
+* Velocity: TBC next meeting
+* Block Diagram: ok
+* UML Diagram: TBC next meeting
+* Infrastructure: TBC next meeting
+* Test and CI: TBC next meeting
+* Testing tables: to be completed once the app is done
+* Static Analisys: TBC next meeting
+
+
+To be done for next meeting: (Next meeting on Tuesday, April 13 at 4PM)
+* TA confirmation about Router page component on MUL diagram
+* TA confirmation about if old/new password tests can count towards the 10 tests
+* Styling; bootstrap navbar, change icon and name, resize profile pic radius 
+* PPT
+
+		
+To discuss next meeting:
+* Verify status of project report progress; TBC sections
+* UML diagram content
+* Discuss TA's response if we have 
+* Review PPT for presentation
+* Finalize submission schedule
+
+
