@@ -21,19 +21,29 @@ Skip the spam, use Postagram.
 Total: X stories, X points over X weeks
 
 Sprint 1 (0 stories,  0 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/1?closed=1
+
 	NS #3: Added readme project description
+
         NS #13: Created basic registration page and user app
 
 Sprint 2 (X stories, X points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/2?closed=1
+
        US #1: As a user,I want to post a picture [100 points][Status: done]
+
        US #9: As a user, I want to register for an account [70 points][Status: done]
 
 Iteration 3(X stories, X points)
+
        US #2: As a user, I want to follow a user [60 points][Status: done]
+
        US #7: As a user, I want to comment on others' photos [40 points][Status: done]
+
        US #60: As a user, I want to have a personal page where my information is displayed [40 points][Status: done]
+
 Iteration 4, Release(X stories, X points)
+
       US #61: As a user, I want to acces my settings page [50 points][Status: done]
+
       US #36: As a user, I want to modify me personal information [35 points][Status: done]
 
 
