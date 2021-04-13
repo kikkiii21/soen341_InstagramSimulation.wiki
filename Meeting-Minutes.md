@@ -475,11 +475,11 @@ Project Report:
 * Infrastructure: TBC next meeting
 * Test and CI: TBC next meeting
 * Testing tables: to be completed once the app is done
-* Static Analisys: TBC next meeting
+* Static Analysis: TBC next meeting
 
 
 To be done for next meeting: (Next meeting on Tuesday, April 13 at 4PM)
-* TA confirmation about Router page component on MUL diagram
+* TA confirmation about Router page component on UML diagram
 * TA confirmation about if old/new password tests can count towards the 10 tests
 * Styling; bootstrap navbar, change icon and name, resize profile pic radius 
 * PPT
