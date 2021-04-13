@@ -50,7 +50,7 @@ Sprint 4, Release(2 stories, 85 points)
 ## Overall Arch and Design
 
 block diagram 
-
+[[images/soen341 Block Diagram.jpg]]
 UML diagram
 
 
