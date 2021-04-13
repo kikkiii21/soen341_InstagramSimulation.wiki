@@ -491,5 +491,45 @@ To discuss next meeting:
 * Discuss TA's response if we have 
 * Review PPT for presentation
 * Finalize submission schedule
+---
+**Meeting 16 - April 13 2021**
+16:00 to 17:35
+Note taker: Khairo
+
+Discussed topics:
+* UML diagram - will be updated according to the TA's feedback.
+* Travis CI tests.
+* Project report; progress verification. 
+* PowerPoint slides and presentation.
+* Ran acceptance test for some remaining issues, then closed.  
+
+Project Report:
+* Team member section : to be completed.
+* Velocity:  (to be confirmed with the TA) 
+* UML Diagram: update required.
+* Infrastructure: TBC next meeting.
+* Test and CI: 4/10 done.
+* Testing tables: to be completed.
+* Static Analysis: TBC next meeting.
+* Presentation slides: major progress.
+
+To be done for the presentation: (Presentation on Friday, April 16)
+* Update database to prepare for the demo and use screenshots in PPT.
+* Complete Travis CI test cases.
+* Finalize PowerPoint slides.
+* Styling; continue improvements.
+
+
+To be done for next meeting: (Next meeting on Wednesday, April 21 at 1PM)
+* TA confirmation about Velocity section and list of issues. (story none-story tasks)
+* finish Infrastructure and Testing tables sections.
+* Run static analysis and add it to the report.
+
+		
+To discuss next meeting:
+* Verify status of project report progress.
+* Discuss TA's response.
+* Finalize submission schedule.
+
 
 
