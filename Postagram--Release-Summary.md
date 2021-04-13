@@ -18,7 +18,7 @@ Skip the spam, use Postagram.
 ## Velocity and a list of user stories and non-story tasks for each iteration
 **(make sure the iteration is a clickable link to the milestone/sprint on GitHub)**
 
-Total: X stories, X points over X weeks
+Total: 7 stories, 395 points over X weeks
 
 Sprint 1 (0 stories,  0 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/1?closed=1
 
@@ -26,13 +26,13 @@ Sprint 1 (0 stories,  0 points) https://github.com/kikkiii21/soen341_InstagramSi
 
         NS #13: Created basic registration page and user app
 
-Sprint 2 (X stories, X points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/2?closed=1
+Sprint 2 (2 stories, 170 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/2?closed=1
 
        US #1: As a user,I want to post a picture [100 points][Status: done]
 
        US #9: As a user, I want to register for an account [70 points][Status: done]
 
-Iteration 3(X stories, X points)
+Sprint 3(3 stories, 140 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/3?closed=1
 
        US #2: As a user, I want to follow a user [60 points][Status: done]
 
@@ -40,7 +40,7 @@ Iteration 3(X stories, X points)
 
        US #60: As a user, I want to have a personal page where my information is displayed [40 points][Status: done]
 
-Iteration 4, Release(X stories, X points)
+Sprint 4, Release(2 stories, 85 points)
 
       US #61: As a user, I want to acces my settings page [50 points][Status: done]
 
