@@ -33,7 +33,7 @@ Iteration 4, Release(X stories, X points)
 
 ## Overall Arch and Design
 
-block diagram (needs to be revised)
+block diagram 
 
 UML diagram
 
