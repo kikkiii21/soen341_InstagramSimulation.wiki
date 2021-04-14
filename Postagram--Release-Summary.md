@@ -10,6 +10,9 @@
 |Khairo-kh      |Khairo Khatib   |40071125 |                 |
 |YiHengYan      |Yi Heng Yan     |40060587 |                 |
 
+Sprint presenter: Jia Xin Li and Judith Lombardo
+Project presenter: Khairo Khatib and Judith Lombardo
+
 ## Project Summary
 Wish your social media app had less spam chain messages? Are you wasting time scrolling through long posts? Postagram is a brand-new social media app that keeps people in the loop through picture sharing without the spam and fuss. Explore the world through the adventures of other users with their posts or keep in touch with your loved ones. With our easy sign-up process, you can breezy get posting within seconds and enjoy the clutter-free interface. 
 
