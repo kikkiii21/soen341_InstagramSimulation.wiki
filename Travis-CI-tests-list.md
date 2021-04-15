@@ -1,10 +1,10 @@
 * Caption for posting picture
 * Comment for posting picture
-* Follow button
-* First name settings page
-* Last name settings page
-* Email settings page
-* Old password settings page
-* New password settings page
+* Follow button: DONE
+* First name settings page: DONE
+* Last name settings page: DONE
+* Email settings page: DONE
+* Old password settings page: DONE
+* New password settings page: DONE
 * Profile picture settings page
 * Posting a picture
