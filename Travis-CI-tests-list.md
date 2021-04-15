@@ -1,5 +1,5 @@
 * Caption for posting picture
-* Comment for posting picture
+* Comment for posting picture DONE
 * Follow button: DONE
 * First name settings page: DONE
 * Last name settings page: DONE
