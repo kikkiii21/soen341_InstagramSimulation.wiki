@@ -530,6 +530,13 @@ To discuss next meeting:
 * Verify status of project report progress.
 * Discuss TA's response.
 * Finalize submission schedule.
+---
+**Meeting 17 - Impromptu meeting April 15
+Note taker: Karen
 
-
+Discussed Topics:
+- Last minute changes and tweaks to web app
+- Presentation overview
+- Slides submission
+- Good times
 
