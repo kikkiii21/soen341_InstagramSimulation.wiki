@@ -47,7 +47,7 @@ Sprint 4, Release(2 stories, 85 points) https://github.com/kikkiii21/soen341_Ins
 
       US #61: As a user, I want to access my settings page [50 points][Status: done]
 
-      US #36: As a user, I want to modify me personal information [35 points][Status: done]
+      US #36: As a user, I want to modify my personal information [35 points][Status: done]
 
 
 ## Overall Arch and Design
