@@ -21,7 +21,7 @@ Skip the spam, use Catsagram.
 ## Velocity and a list of user stories and non-story tasks for each iteration
 **(make sure the iteration is a clickable link to the milestone/sprint on GitHub)**
 
-Total: 7 stories, 395 points over 11 weeks
+Total: 7 stories, 395 points over 12 weeks
 
 Sprint 1 (0 stories,  0 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/1?closed=1
 
