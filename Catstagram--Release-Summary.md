@@ -18,7 +18,6 @@ Wish your social media app had less spam chain messages and more cat pictures? A
 Skip the spam, use Catsagram. 
 
 ## Velocity and a list of user stories for each iteration
-**(make sure the iteration is a clickable link to the milestone/sprint on GitHub)**
 
 Total: 7 stories, 395 points over 12 weeks
 
