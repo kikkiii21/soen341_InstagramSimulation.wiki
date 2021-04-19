@@ -2,7 +2,7 @@
 
 ## Team Members
 | **Github ID** |   **Name**     | **ID**  |** Story Points**|
-|-------------- |--------------- |---------|-----------------|
+|-------------- |--------------- |---------|:---------------:|
 |kikkiii21      |Judith Lombardo |29737472 |     71          | 
 |kilobeaw       |Jason Li        |40135468 |     52          | 
 |jacklibb       |Jia Xin Li      |40136094 |     74          | 
@@ -26,29 +26,29 @@ Total: 7 stories, 395 points over 12 weeks
 
 [Sprint 1](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/1?closed=1) (0 stories,  0 points) 
 
-	NS #3: Added readme project description
+        NS [#3](https://github.com/kikkiii21/soen341_InstagramSimulation/pull/3): Added readme project description
 
-        NS #13: Created basic registration page and user app
+        NS [#13](https://github.com/kikkiii21/soen341_InstagramSimulation/pull/13): Created basic registration page and user app
 
 [Sprint 2](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/2?closed=1) (2 stories, 170 points) 
 
-       US #1: As a user,I want to post a picture [100 points][Status: done]
+       US [#1](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/1): As a user,I want to post a picture [100 points][Status: done]
 
-       US #9: As a user, I want to register for an account [70 points][Status: done]
+       US [#9](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/9): As a user, I want to register for an account [70 points][Status: done]
 
 [Sprint 3](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/3?closed=1)(3 stories, 140 points) 
 
-       US #2: As a user, I want to follow a user [60 points][Status: done]
+       US [#2](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/2): As a user, I want to follow a user [60 points][Status: done]
 
-       US #7: As a user, I want to comment on others' photos [40 points][Status: done]
+       US [#7](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/7): As a user, I want to comment on others' photos [40 points][Status: done]
 
-       US #60: As a user, I want to have a personal page where my information is displayed [40 points][Status: done]
+       US [#60](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/60): As a user, I want to have a personal page where my information is displayed [40 points][Status: done]
 
 [Sprint 4](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/4?closed=1), Release(2 stories, 85 points)
 
-      US #61: As a user, I want to access my settings page [50 points][Status: done]
+      US [#61](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/61): As a user, I want to access my settings page [50 points][Status: done]
 
-      US #36: As a user, I want to modify my personal information [35 points][Status: done]
+      US [#36](https://github.com/kikkiii21/soen341_InstagramSimulation/issues/36): As a user, I want to modify my personal information [35 points][Status: done]
 
 
 ## Overall Arch and Design
