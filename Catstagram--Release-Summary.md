@@ -36,7 +36,7 @@ Total: 7 stories, 395 points over 12 weeks
 
        US #9: As a user, I want to register for an account [70 points][Status: done]
 
-Sprint 3(3 stories, 140 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/3?closed=1
+[Sprint 3](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/3?closed=1)(3 stories, 140 points) 
 
        US #2: As a user, I want to follow a user [60 points][Status: done]
 
@@ -44,7 +44,7 @@ Sprint 3(3 stories, 140 points) https://github.com/kikkiii21/soen341_InstagramSi
 
        US #60: As a user, I want to have a personal page where my information is displayed [40 points][Status: done]
 
-Sprint 4, Release(2 stories, 85 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/4
+[Sprint 4]( https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/4), Release(2 stories, 85 points)
 
       US #61: As a user, I want to access my settings page [50 points][Status: done]
 
