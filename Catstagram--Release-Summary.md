@@ -11,6 +11,7 @@
 |YiHengYan      |Yi Heng Yan     |40060587 |     53          | 
 
 Sprint presenter: Jia Xin Li and Judith Lombardo
+
 Project presenter: Khairo Khatib and Judith Lombardo
 
 ## Project Summary
@@ -23,13 +24,13 @@ Skip the spam, use Catsagram.
 
 Total: 7 stories, 395 points over 12 weeks
 
-Sprint 1 (0 stories,  0 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/1?closed=1
+[Sprint 1](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/1?closed=1) (0 stories,  0 points) 
 
 	NS #3: Added readme project description
 
         NS #13: Created basic registration page and user app
 
-Sprint 2 (2 stories, 170 points) https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/2?closed=1
+[Sprint 2](https://github.com/kikkiii21/soen341_InstagramSimulation/milestone/2?closed=1) (2 stories, 170 points) 
 
        US #1: As a user,I want to post a picture [100 points][Status: done]
 
