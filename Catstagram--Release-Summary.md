@@ -1,7 +1,7 @@
 ## Team Members
 | **Github ID** |   **Name**     | **ID**  |** Story Points**|
 |-------------- |--------------- |---------|:---------------:|
-|kikkiii21      |Judith Lombardo |29737472 |     71          | 
+|**kikkiii21**     |**Judith Lombardo** |**29737472** |    **71**      | 
 |kilobeaw       |Jason Li        |40135468 |     52          | 
 |jacklibb       |Jia Xin Li      |40136094 |     74          | 
 |massimolopez11 |Massimo Lopez   |40095372 |     66          | 
