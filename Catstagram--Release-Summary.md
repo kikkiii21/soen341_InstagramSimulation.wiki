@@ -3,12 +3,12 @@
 ## Team Members
 | **Github ID** |   **Name**     | **ID**  |** Story Points**|
 |-------------- |--------------- |---------|-----------------|
-|kikkiii21      |Judith Lombardo |29737472 |                 |
-|kilobeaw       |Jason Li        |40135468 |                 |
-|jacklibb       |Jia Xin Li      |40136094 |                 |
-|massimolopez11 |Massimo Lopez   |40095372 |                 |
-|Khairo-kh      |Khairo Khatib   |40071125 |                 |
-|YiHengYan      |Yi Heng Yan     |40060587 |                 |
+|kikkiii21      |Judith Lombardo |29737472 |     72          | 
+|kilobeaw       |Jason Li        |40135468 |     53          | 
+|jacklibb       |Jia Xin Li      |40136094 |     75          | 
+|massimolopez11 |Massimo Lopez   |40095372 |     67          | 
+|Khairo-kh      |Khairo Khatib   |40071125 |     75          | 
+|YiHengYan      |Yi Heng Yan     |40060587 |     53          | 
 
 Sprint presenter: Jia Xin Li and Judith Lombardo
 Project presenter: Khairo Khatib and Judith Lombardo
