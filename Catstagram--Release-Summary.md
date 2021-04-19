@@ -1,5 +1,3 @@
-**6 pages max**
-
 ## Team Members
 | **Github ID** |   **Name**     | **ID**  |** Story Points**|
 |-------------- |--------------- |---------|:---------------:|
@@ -53,9 +51,9 @@ Total: 7 stories, 395 points over 12 weeks
 
 ## Overall Arch and Design
 
-block diagram 
+Block Diagram 
 [[images/soen341 Block Diagram.jpg]]
-UML diagram
+UML Diagram
 [[images/UML.jpg]]
 
 ## Infrastructure
