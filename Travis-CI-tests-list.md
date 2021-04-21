@@ -6,5 +6,5 @@
 * Email settings page: DONE
 * Old password settings page: DONE
 * New password settings page: DONE
-* Profile picture settings page
-* Posting a picture
+* Profile picture settings page DONE
+* Posting a picture DONE
