@@ -64,6 +64,18 @@ Max 1 paragraph description of why you are using this framework.
 
 Max 1 paragraph description of other alternatives and why you didn’t choose them
 
+•	Django Web Framework
+The Django web framework was used to develop the backside of the application. The Django Framework provides lots of built-in libraries for creating our application. Django uses an MVT (Model View Template) architecture. Django has a pre-build User model, which is a feature built in to Django so that a programmer does not need to create a model for a user. For every feature that we wanted to include in our app, a model class was made for that feature. This way we never had to directly communicate with the SQLite database. By creating a class that extends the Django model class, the attributes in our classes for our features made up the templates of our database. Django makes it easy to automate test cases for Travis CI. We can run test by running the script and Travis will assert if our test is correct. The libraries that Django provides make it very easy to develop the application. 
+
+There are other frameworks for developing web apps like Flask, and Ruby on Rails. We did not use Ruby on rails because it uses Ruby. Django is a python-based web development app and since python was more familiar to us, we went with Django. Flask is also using python to develop applications. But Django has a wider library to chooses from and more functionalities that make it easier to develop apps. Django has tools to communicate with the database without learning any of the code for SQLite. With Flask, however, since it does not have those libraries, we would have had to make the templates for our features directly using SQLite database language, which would have been another learning curve.
+
+•	Django rest Framework
+The Django Rest Framework is an API used to transform the data being sent and received by the database into json routes. The Rest Framework is necessary for our website because since we are using React to connect to the frontend of the application, the data must be transformed into a json format so that it can be read by the React components. With the Rest Framework, we create serializer classes for each of our models. These classes are what convert our models in the database into a json route. Then we create the views classes for the models which show are the actual routes for passing in data to our website. The Views classes are the backend routes of the site. These routes are where we either update or add features to the data in the database.
+
+The Django rest Framework is the only way we know how to convert our data into a json format. One way that we were considering creating passing in data was by creating our own forms to pass in data to our models. To do this we would have needed to use some HTML, CSS, and some python scripts to create the forms, as supposed to using the tools provide by the Rest API to create our json forms. Unfortunately, it would have taken a lot of time to create forms this way and would have been difficult to transform our data into something that the frontend can use to display that data. The Rest API was the optimal choice and only took us hours to learn the basics of the framework.
+
+•	Django knox library
+•	React
 
 ## Name Conventions
 List your naming conventions or just provide a link to the standard ones used online.
