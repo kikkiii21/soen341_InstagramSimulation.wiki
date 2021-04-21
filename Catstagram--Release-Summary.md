@@ -135,9 +135,91 @@ List the 5 most important acceptance tests with links below.
 This project used Travis CI as a continuous integration environment. Each commit automatically triggers a build in the environment and performs the developer-defined tests. Each unit test verifies different input groups from different features. Each build will result in either a "passed" or "failed" build, which indicates whether the tests were successfully completed.
 [Click here](https://travis-ci.com/github/kikkiii21/soen341_InstagramSimulation) to access the CI.
 
-Describe the choice of the static analysis tool and how do you run it. The static analysis tool should analyze the language that is used in the majority of your source code. 
+
+For static analysis, this project utilized a tool called [Deepscourse](https://deepsource.io/). Deepsouce is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool require a config file that will be setup automatically based on the user settings. Then after authorizing Github repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
+
+The appendex has a decription of 10 issues found in the static analysis report. You can also view the full analysis report by clicking on the Deepsource badge in the README file. Alternatively, click on [this link](https://deepsource.io/gh/kikkiii21/soen341_InstagramSimulation/?ref=repository-badge) to go to the report.
 
 
 ## Appendix
-Attach a report as an appendix (not counted for the 6 pages) from static analysis tools by running the static analysis tool on your source code. Randomly select 10 detected problems and discuss what you see.
+Below we can see 10 selected issues from the static analysis report and some discussion on the reasons for the issue and the possible effects it may have on the project.
+---
+
+[[images/static1.png]]
+
+[[images/static11.png]]
+
+From the static analysis, we can see that we have some assigned variables that we are not using anywhere in the code. This can cause many issues related to the readability and maintainability of the code. The most likely cause of these unused variables is incomplete refactoring. Also, this can affect the performance and load time of the code if there are too many unnecessary variables. Refer to the screenshots above for the analysis error message and an example of an occurrence of that error in the code.
+
+---
+
+[[images/static2.png]]
+
+[[images/static22.png]]
+
+The issue here is that we are overriding without ensuring the both overridden method and overriding method accept the same number/type of parameters. While python still allows this, it can result in an unexpected behavior. Specifically, errors can happen when the overriding method is called with a number of parameters that is also acceptable by the overridden method. According to the analysis description, this violates the Liskov substitution principle.
+
+---
+
+[[images/static3.png]]
+
+[[images/static33.png]]
+
+Here we are inherited the abstract class BaseSerializer, but we did not override all the abstract methods in that class. This can cause errors if the methods are used, or it can result in an unexpected behavior.
+
+---
+
+[[images/static4.png]]
+
+[[images/static44.png]]
+
+According to the analysis report, it is recommended to include propsType to avoid runtime errors. Setting propsType for our props ensure that we always have the right type of props, and we always have a value for the props when they are required. It is recommended to always add propsType for a component as it avoids runtime errors. Using this can improve the reliability of the code as the developers can get a warning when invalid props are being passed.
+
+---
+
+[[images/static5.png]]
+
+[[images/static55.png]]
+
+Opening a file using &quot;with&quot; statement is preferred as function open implements the context manager protocol that releases the resource when it is outside of the with block. Not doing so requires you to manually release the resource.
+
+---
+
+[[images/static6.png]]
+
+[[images/static66.png]]
+
+Some props in react adds a lot of complexity to components (such as styling related props). It is a good practice to refrain from using such props on React components. Note that this complexity issue only applies for actual React components and not DOM nodes such as \&lt;div\&gt;. Therefore, it is better to use DOM nodes for these complex probs rather than adding them directly in react components.
+
+---
+
+[[images/static7.png]]
+
+[[images/static77.png]]
+
+It is not always a good practice to use string literals in JSX expressions. We might need to stay consistent with our naming or implement a translation system which can be a lot easier in we have strings encapsulated in JavaScript or JavaScript variables.
+
+---
+
+[[images/static8.png]]
+
+[[images/static88.png]]
+
+When writing JSX code we need to be careful with the attributes and naming. All DOM properties should be used in camelCase style unlike what we would do if we were writing pure HTML. For instance, in the image above we are using the &quot;for&quot; attribute which is what we would use in a normal HTML document. However, in JSX the same attribute should be called as &quot;htmlFor&quot;.
+
+---
+
+[[images/static9.png]]
+
+[[images/static99.png]]
+
+A bind call or arrow function in a JSX prop will create a brand new function on every single render. This is bad for performance, as it may cause unnecessary re-renders if a brand new function is passed as a prop to a component that uses reference equality check on the prop to determine if it should update.
+
+---
+
+[[images/static10.png]]
+
+[[images/static1010.png]]
+
+As we know, the default value for the HTML attribute &quot;type&quot; in a button element is submit. This implies that if we do not specify the &quot;type&quot; attribute to a button it will take the default value of submit. However, it is a bad practice to omit the type attribute even if we want a submit button. This can cause unwanted behavior and reloads of the page if we omit the attribute somewhere we are not submitting.
 
