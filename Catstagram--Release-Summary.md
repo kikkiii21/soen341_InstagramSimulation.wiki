@@ -112,7 +112,7 @@ Key files: top 5 most important files (full path).
 |[instagram/posts/views.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/views.py)|Contains the PostAPI, PostCommentsAPI and PostDetailAPI required to post a picture, picture details and post comments.|
 |[instagram/posts/serializers.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/serializers.py)|Set fields for the post ID, caption, picture, author name, comments and date of posting.|
 |[instagram/posts/urls.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/urls.py)|Contains the paths for the PostAPI, the PostDetailAPI and the PostCommentsAPI to link to the postsEndpoint.|
-|[instagram/frontend/src/components/SharedComponents/CreatePost.js](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/frontend/src/components/SharedComponents/CreatePost.js)|Component in the frontend that posts the pictures along with the caption and comments.|
+|[instagram/posts/permissions.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/permissions.py)|Checks to see if user is the owner of the object for access.|
 
 
 ## Testing and Continuous Integration
@@ -134,7 +134,7 @@ List the 5 most important acceptance tests with links below.
 |https://github.com/kikkiii21/soen341_InstagramSimulation/issues/2|To Test the feature of a user can successfully follow someone and have the following page where can see the followed posts|
 |https://github.com/kikkiii21/soen341_InstagramSimulation/issues/7|To Test the feature of a user can successfully comment on posts(others and himself) )|
 |https://github.com/kikkiii21/soen341_InstagramSimulation/issues/9|To Test the feature of a user can register for an account and login in |
-|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/60|To test the user who logged in can have a profile page that display all his posts|
+|https://github.com/kikkiii21/soen341_InstagramSimulation/issues/36|The feature that a user can modify information for his or her user account|
 
 This project used Travis CI as a continuous integration environment. Each commit automatically triggers a build in the environment and performs the developer-defined tests. Each unit test verifies different input groups from different features. Each build will result in either a "passed" or "failed" build, which indicates whether the tests were successfully completed.
 [Click here](https://travis-ci.com/github/kikkiii21/soen341_InstagramSimulation) to access the CI.
