@@ -541,9 +541,11 @@ Discussed Topics:
 - Good times
 ---
 **Meeting 18 - April 21 2021 13:00 to 2:30 Note taker: Massimo**
+
 Discussed topics:
 - Talked about the report
 - Talked about static analysis DeepSource for javascript code
+
 To be done/whats left for the report:
 - Static analysis to be completed
 - Infrastructure
