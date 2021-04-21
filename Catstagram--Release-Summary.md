@@ -142,6 +142,7 @@ The appendix has a description of 10 issues found in the static analysis report.
 
 
 ## Appendix
+
 Below we can see 10 selected issues from the static analysis report and some discussion on the reasons for the issue and the possible effects it may have on the project.
 ---
 
