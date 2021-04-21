@@ -82,6 +82,10 @@ The Django rest Framework is the only way we know how to convert our data into a
 
 •	Django knox library
 [React](https://reactjs.org/)
+The React Framework is a JavaScript frontend Framework. We designed components in the JavaScript files so that the components can display that information in the links of the website. We created fields inside our components so that users can enter the information to either post a picture, follow a user, comment on a post and update their profile. There is also code in our components to return to us the data in a JSON format so then we can see the user's posts, number of followers, etc… We used JavaScript to come up with the components for the site, a bit of Html to create the main route of the site, in which all routes will access that Html route, and a bit of CSS for formatting the HTML pages.
+
+There are other frontend frameworks for displaying our web pages such as Angular JS and Vue JS. These are also good options for creating a website. However, the React Framework is the most popular frontend tool according to Google trends in comparison to Vue and Angular. So it is more beneficial for us to learn a framework that more people are using. Also, React is important still to learn for Frontend development since many companies require frontend developers with experience using React JS. 
+
 
 ## Name Conventions
 ###  Python code
