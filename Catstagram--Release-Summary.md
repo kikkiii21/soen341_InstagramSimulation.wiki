@@ -108,11 +108,11 @@ Key files: top 5 most important files (full path).
 
 |File path with a clickable GitHub link |Purpose (1 line description)|
 |---------------------------------------|----------------------------|
-|                                       |                            |
-|                                       |                            |
-|                                       |                            |
-|                                       |                            |
-|                                       |                            |
+|[instagram/posts/models.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/models.py)|Post class inside models.py to create post format and return the picture and the caption author.|
+|[instagram/posts/views.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/views.py)|Contains the PostAPI, PostCommentsAPI and PostDetailAPI required to post a picture, picture details and post comments.|
+|[instagram/posts/serializers.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/serializers.py)|Set fields for the post ID, caption, picture, author name, comments and date of posting.|
+|[instagram/posts/urls.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/urls.py)|Contains the paths for the PostAPI, the PostDetailAPI and the PostCommentsAPI to link to the postsEndpoint.|
+|[instagram/posts/permissions.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/permissions.py)|Checks to see if user is the owner of the object for access.|
 
 
 ## Testing and Continuous Integration
