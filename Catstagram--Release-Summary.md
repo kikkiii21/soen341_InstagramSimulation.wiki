@@ -65,7 +65,7 @@ Total: 7 stories, 395 points over 12 weeks
 ## Overall Arch and Design
 
 Block Diagram 
-[[images/soen341 Block Diagram.jpg]]
+[[images/soen341 Block Diagram-2.jpg]]
 UML Diagram
 [[images/UML.jpg]]
 
