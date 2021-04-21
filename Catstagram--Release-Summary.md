@@ -136,9 +136,9 @@ This project used Travis CI as a continuous integration environment. Each commit
 [Click here](https://travis-ci.com/github/kikkiii21/soen341_InstagramSimulation) to access the CI.
 
 
-For static analysis, this project utilized a tool called [Deepscourse](https://deepsource.io/). Deepsouce is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool require a config file that will be setup automatically based on the user settings. Then after authorizing Github repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
+For static analysis, this project utilized a tool called [Deepscourse](https://deepsource.io/). Deepsouce is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool requires a config file that will be setup automatically based on the user settings. Then after authorizing GitHub repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
 
-The appendex has a decription of 10 issues found in the static analysis report. You can also view the full analysis report by clicking on the Deepsource badge in the README file. Alternatively, click on [this link](https://deepsource.io/gh/kikkiii21/soen341_InstagramSimulation/?ref=repository-badge) to go to the report.
+The appendix has a description of 10 issues found in the static analysis report. You can also view the full analysis report by clicking on the Deepsource badge in the README file. Alternatively, click on [this link](https://deepsource.io/gh/kikkiii21/soen341_InstagramSimulation/?ref=repository-badge) to go to the report.
 
 
 ## Appendix
@@ -189,7 +189,7 @@ Opening a file using &quot;with&quot; statement is preferred as function open im
 
 [[images/static66.png]]
 
-Some props in react adds a lot of complexity to components (such as styling related props). It is a good practice to refrain from using such props on React components. Note that this complexity issue only applies for actual React components and not DOM nodes such as \&lt;div\&gt;. Therefore, it is better to use DOM nodes for these complex probs rather than adding them directly in react components.
+Some props in react adds a lot of complexity to components (such as styling related props). It is a good practice to refrain from using such props on React components. Note that this complexity issue only applies for actual React components and not DOM nodes such as &lt;div&gt;. Therefore, it is better to use DOM nodes for these complex probs rather than adding them directly in react components.
 
 ---
 
