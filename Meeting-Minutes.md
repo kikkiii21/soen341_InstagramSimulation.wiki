@@ -539,7 +539,7 @@ Discussed Topics:
 - Presentation overview
 - Slides submission
 - Good times
-
+---
 **Meeting 18 - April 21 2021 13:00 to 2:30 Note taker: Massimo**
 Discussed topics:
 - Talked about the report
@@ -548,4 +548,5 @@ To be done/whats left for the report:
 - Static analysis to be completed
 - Infrastructure
 - Convert Github wiki page release summary into a pdf document and send it to the teacher on moodle.
+
 This will most likely be our last meeting.
