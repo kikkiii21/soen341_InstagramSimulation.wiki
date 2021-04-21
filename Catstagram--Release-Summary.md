@@ -136,7 +136,7 @@ This project used Travis CI as a continuous integration environment. Each commit
 [Click here](https://travis-ci.com/github/kikkiii21/soen341_InstagramSimulation) to access the CI.
 
 
-For static analysis, this project utilized a tool called [Deepscourse](https://deepsource.io/). Deepsouce is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool requires a config file that will be setup automatically based on the user settings. Then after authorizing GitHub repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
+For static analysis, this project utilized a tool called [Deepsourse](https://deepsource.io/). Deepsource is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool requires a config file that will be setup automatically based on the user settings. Then after authorizing GitHub repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
 
 The appendix has a description of 10 issues found in the static analysis report. You can also view the full analysis report by clicking on the Deepsource badge in the README file. Alternatively, click on [this link](https://deepsource.io/gh/kikkiii21/soen341_InstagramSimulation/?ref=repository-badge) to go to the report.
 
