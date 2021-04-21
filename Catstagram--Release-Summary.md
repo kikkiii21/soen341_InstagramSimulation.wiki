@@ -86,11 +86,11 @@ Key files: top 5 most important files (full path).
 List the 5 most important unit test with links below.
 |Test File path with a clickable GitHub link |Purpose (1 line description)|
 |--------------------------------------------|----------------------------|
-|                                            |                            |
-|                                            |                            |
-|                                            |                            |
-|                                            |                            |
-|                                            |                            |
+|[/instagram/accounts/tests/test_views.py#L83-L104](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/5c6b7366256f8ac07f4412e123915ed84db2b806/instagram/accounts/tests/test_views.py#L83-L104)|To test if the database is updated correctly when user changes their email|
+|[/instagram/accounts/tests/test_views.py#L106-L132](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/5c6b7366256f8ac07f4412e123915ed84db2b806/instagram/accounts/tests/test_views.py#L106-L132)|To test if the database is updated correctly when user changes their password|
+|[/instagram/accounts/tests/test_views.py#L169-L210](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/5c6b7366256f8ac07f4412e123915ed84db2b806/instagram/accounts/tests/test_views.py#L169-L210)|To test if the database is updated correctly when user follows another user|
+|[/instagram/posts/tests/test_views.py#L44-L81](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/5c6b7366256f8ac07f4412e123915ed84db2b806/instagram/posts/tests/test_views.py#L44-L81)|To test if the database is updated correctly when user uploads a photo while creating a post|
+|[/instagram/posts/tests/test_views.py#L12-L41](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/5c6b7366256f8ac07f4412e123915ed84db2b806/instagram/posts/tests/test_views.py#L12-L41)|To test if the database is updated correctly when user uploads a caption while creating a post|
 
 
 List the 5 most important acceptance tests with links below.
@@ -102,7 +102,8 @@ List the 5 most important acceptance tests with links below.
 |https://github.com/kikkiii21/soen341_InstagramSimulation/issues/9|To Test the feature of a user can register for an account and login in |
 |https://github.com/kikkiii21/soen341_InstagramSimulation/issues/60|To test the user who logged in can have a profile page that display all his posts|
 
-Describe your continuous integration environment. Include a link to your CI.
+This project used Travis CI as a continuous integration environment. Each commit automatically triggers a build in the environment and performs the developer-defined tests. Each unit test verifies different input groups from different features. Each build will result in either a "passed" or "failed" build, which indicates whether the tests were successfully completed.
+[Click here](https://travis-ci.com/github/kikkiii21/soen341_InstagramSimulation) to access the CI.
 
 Describe the choice of the static analysis tool and how do you run it. The static analysis tool should analyze the language that is used in the majority of your source code. 
 
