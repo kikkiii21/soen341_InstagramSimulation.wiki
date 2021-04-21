@@ -1,13 +1,6 @@
-* Team members: Judy
-* Project Summary: Karen
-* Velocity + list of US: Judy
-* Overall Arch and Design: Judy (block diagram) + Yiheng (UML)
+
 * Infrastructure: Massimo
-* Name Convention: Massimo
 * Code: Jason
-* Continuous Integration: Karen + Jason/Massimo
-* Testing tables: Yiheng
-* Describe CI environment: Karen + Jason/Massimo
 * Static Analysis: Khairo
 
 
