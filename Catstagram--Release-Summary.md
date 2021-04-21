@@ -1,6 +1,5 @@
 
 * Infrastructure: Massimo
-* Code: Jason
 * Static Analysis: Khairo
 
 
