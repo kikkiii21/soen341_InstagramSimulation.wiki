@@ -1,9 +1,4 @@
 
-* Infrastructure: Massimo
-* Static Analysis: Khairo
-
-
-
 ## Team Members
 | **Github ID** |   **Name**     | **ID**  |**Story Points**|
 |-------------- |--------------- |---------|:---------------:|
@@ -57,18 +52,14 @@ Total: 7 stories, 395 points over 12 weeks
 ## Overall Arch and Design
 
 Block Diagram 
+
 [[images/soen341 Block Diagram-2.jpg]]
+
 UML Diagram
+
 [[images/UML.jpg]]
 
 ## Infrastructure
-For each library, framework, database, tool, etc
-
-Name and link
-
-Max 1 paragraph description of why you are using this framework.
-
-Max 1 paragraph description of other alternatives and why you didn’t choose them
 
 [Django Web Framework](https://www.djangoproject.com/start/overview/)
 The Django web framework was used to develop the backside of the application. The Django Framework provides lots of built-in libraries for creating our application. Django uses an MVT (Model View Template) architecture. Django has a pre-build User model, which is a feature built in to Django so that a programmer does not need to create a model for a user. For every feature that we wanted to include in our app, a model class was made for that feature. This way we never had to directly communicate with the SQLite database. By creating a class that extends the Django model class, the attributes in our classes for our features made up the templates of our database. Django makes it easy to automate test cases for Travis CI. We can run test by running the script and Travis will assert if our test is correct. The libraries that Django provides make it very easy to develop the application. 
@@ -80,8 +71,7 @@ The Django Rest Framework is an API used to transform the data being sent and re
 
 The Django rest Framework is the only way we know how to convert our data into a json format. One way that we were considering creating passing in data was by creating our own forms to pass in data to our models. To do this we would have needed to use some HTML, CSS, and some python scripts to create the forms, as supposed to using the tools provide by the Rest API to create our json forms. Unfortunately, it would have taken a lot of time to create forms this way and would have been difficult to transform our data into something that the frontend can use to display that data. The Rest API was the optimal choice and only took us hours to learn the basics of the framework.
 
-•	Django knox library
-[React](https://reactjs.org/)
+[Django library React](https://reactjs.org/)
 The React Framework is a JavaScript frontend Framework. We designed components in the JavaScript files so that the components can display that information in the links of the website. We created fields inside our components so that users can enter the information to either post a picture, follow a user, comment on a post and update their profile. There is also code in our components to return to us the data in a JSON format so then we can see the user's posts, number of followers, etc… We used JavaScript to come up with the components for the site, a bit of Html to create the main route of the site, in which all routes will access that Html route, and a bit of CSS for formatting the HTML pages.
 
 There are other frontend frameworks for displaying our web pages such as Angular JS and Vue JS. These are also good options for creating a website. However, the React Framework is the most popular frontend tool according to Google trends in comparison to Vue and Angular. So it is more beneficial for us to learn a framework that more people are using. Also, React is important still to learn for Frontend development since many companies require frontend developers with experience using React JS. 
@@ -89,19 +79,18 @@ There are other frontend frameworks for displaying our web pages such as Angular
 
 ## Name Conventions
 ###  Python code
-* The styling of python code follows PEP8 documentation. https://www.python.org/dev/peps/pep-0008/#type-variable-names
+* The styling of python code follows [PEP8 documentation guideline](https://www.python.org/dev/peps/pep-0008/#type-variable-names)
 * Variable name are almost always written in snail case (eg. a variable for the number of followers: number_of_followers)
 * Class Names are Capitalized (eg. FollowListAPI)
 * Function names are in snail case.
 
 ### JavaScript code
-* The styling of JavaScript code follows this general guideline. https://www.labkey.org/Documentation/wiki-page.view?name=naming
+* The styling of JavaScript code follows this [general guideline](https://www.labkey.org/Documentation/wiki-page.view?name=naming)
 * variable names/components are in camel case (eg. a variable for the number of followers: numberOfFollowers)
 
-#Code
+## Code
+
 Key files: top 5 most important files (full path).
-
-
 |File path with a clickable GitHub link |Purpose (1 line description)|
 |---------------------------------------|----------------------------|
 |[instagram/posts/models.py](https://github.com/kikkiii21/soen341_InstagramSimulation/blob/main/instagram/posts/models.py)|Post class inside models.py to create post format and return the picture and the caption author.|
@@ -135,8 +124,7 @@ List the 5 most important acceptance tests with links below.
 This project used Travis CI as a continuous integration environment. Each commit automatically triggers a build in the environment and performs the developer-defined tests. Each unit test verifies different input groups from different features. Each build will result in either a "passed" or "failed" build, which indicates whether the tests were successfully completed.
 [Click here](https://travis-ci.com/github/kikkiii21/soen341_InstagramSimulation) to access the CI.
 
-
-For static analysis, this project utilized a tool called [Deepsourse](https://deepsource.io/). Deepsource is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool requires a config file that will be setup automatically based on the user settings. Then after authorizing GitHub repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
+For static analysis, this project utilized a tool called [Deepsource](https://deepsource.io/). Deepsource is a static analysis tool that can be used with many programming languages such as Python and JavaScript. Since Deepsource supports both languages and frameworks we are using in this project, it is a perfect choice to use in our case. The tool requires a config file that will be setup automatically based on the user settings. Then after authorizing GitHub repository with Deepsource, static analysis is performed on every commit/pull request. (based on user preferences)
 
 The appendix has a description of 10 issues found in the static analysis report. You can also view the full analysis report by clicking on the Deepsource badge in the README file. Alternatively, click on [this link](https://deepsource.io/gh/kikkiii21/soen341_InstagramSimulation/?ref=repository-badge) to go to the report.
 
@@ -144,6 +132,7 @@ The appendix has a description of 10 issues found in the static analysis report.
 ## Appendix
 
 Below we can see 10 selected issues from the static analysis report and some discussion on the reasons for the issue and the possible effects it may have on the project.
+
 ---
 
 [[images/static1.png]]
